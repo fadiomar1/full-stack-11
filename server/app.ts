@@ -1,0 +1,12 @@
+import express from "express";
+import cors from "cors";
+import { config } from "./config.js";
+import auth from "./routes/auth.js";
+import applications from "./routes/applications.js";
+import ai from "./routes/ai.js";
+import admin from "./routes/admin.js";
+import { errorHandler, notFound } from "./middleware/error.js";
+export const app=express();
+app.disable("x-powered-by"); app.use(cors({origin:config.CLIENT_URL})); app.use(express.json({limit:"1mb"}));
+app.get("/api/health",(_req,res)=>res.json({status:"ok",service:"careerpilot-api"}));
+app.use("/api/auth",auth); app.use("/api/applications",applications); app.use("/api/ai",ai); app.use("/api/admin",admin); app.use(notFound); app.use(errorHandler);

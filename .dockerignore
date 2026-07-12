@@ -1,0 +1,8 @@
+node_modules
+.next
+server-dist
+.git
+.env
+coverage
+work
+outputs
