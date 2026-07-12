@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CareerPilot AI
 
 منصة عربية متكاملة لإدارة رحلة البحث عن عمل، صُممت كمشروع Portfolio احترافي يثبت مهارات Full Stack المطلوبة في سوق العمل.
@@ -79,3 +80,6 @@ server/              Express API
 Dockerfile           Web/API multi-stage images
 docker-compose.yml   Local full stack
 ```
+=======
+# full-stack-2
+>>>>>>> a1dc6d6eed63d25beda99f55443feb5123311cd7
